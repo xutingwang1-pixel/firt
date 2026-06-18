@@ -1,0 +1,34 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="Flask" />
+          <option value="python-dotenv" />
+          <option value="SQLAlchemy" />
+          <option value="uWSGI" />
+          <option value="PyMySQL" />
+          <option value="transformers" />
+          <option value="torch" />
+          <option value="numpy" />
+          <option value="protobuf" />
+          <option value="scikit-learn" />
+          <option value="openpyxl" />
+          <option value="jieba" />
+          <option value="pandas" />
+          <option value="accelerate" />
+          <option value="tqdm" />
+          <option value="cryptography" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyStubPackagesAdvertiser" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="pandas" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
